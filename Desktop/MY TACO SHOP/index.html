@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Faisal's Fast Food Shop">
+    <title>Faisal's Fast Food Shop</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🍔 Faisal's Fast Food Shop</h1>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#hours">Store Hours</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <hr>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home">
+
+            <h2>Welcome to Faisal's Fast Food Shop</h2>
+
+            <figure>
+                <img src="images/fast-food.png"
+                     alt="Faisal's Fast Food Shop"
+                     width="600">
+
+                <figcaption>Fresh and Delicious Fast Food</figcaption>
+            </figure>
+
+            <p>
+                We serve fresh, delicious and affordable fast food
+                made with quality ingredients.
+            </p>
+
+        </section>
+
+        <hr>
+
+
+        <!-- About Section -->
+        <section id="about">
+
+            <h2>About Us</h2>
+
+            <figure>
+                <img src="images/burger.png"
+                     alt="Fresh and delicious burger"
+                     width="500">
+
+                <figcaption>Our delicious fast food</figcaption>
+            </figure>
+
+            <p>
+                Faisal's Fast Food Shop was created to provide
+                delicious, fresh and affordable food for everyone.
+            </p>
+
+            <p>
+                Our food is prepared with fresh ingredients and
+                served with great taste and quality.
+            </p>
+
+            <h3>Food Trivia</h3>
+
+            <details>
+                <summary>Why is fast food so popular?</summary>
+
+                <p>
+                    Fast food is popular because it is quick,
+                    convenient, affordable and easy to enjoy.
+                </p>
+            </details>
+
+        </section>
+
+        <hr>
+
+
+        <!-- Menu Section -->
+        <section id="menu">
+
+            <h2>Our Menu</h2>
+
+            <table border="1">
+
+                <caption>Our Fast Food Items</caption>
+
+                <thead>
+                    <tr>
+                        <th>Food Item</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Chicken Burger</td>
+                        <td>1</td>
+                        <td>$3.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Beef Burger</td>
+                        <td>1</td>
+                        <td>$3.50</td>
+                    </tr>
+
+                    <tr>
+                        <td>Chicken Pizza</td>
+                        <td>1</td>
+                        <td>$5.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>French Fries</td>
+                        <td>1</td>
+                        <td>$2.00</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">
+                            Cold drinks are also available!
+                        </td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+            <p>
+                <a href="#home">Back to Top</a>
+            </p>
+
+        </section>
+
+        <hr>
+
+
+        <!-- Store Hours -->
+        <section id="hours">
+
+            <h2>Store Hours</h2>
+
+            <p>
+                We are open 7 days a week!
+            </p>
+
+            <dl>
+
+                <dt>Monday - Friday</dt>
+                <dd>11:00 AM - 10:00 PM</dd>
+
+                <dt>Saturday</dt>
+                <dd>11:00 AM - 11:00 PM</dd>
+
+                <dt>Sunday</dt>
+                <dd>12:00 PM - 9:00 PM</dd>
+
+            </dl>
+
+        </section>
+
+        <hr>
+
+
+        <!-- Contact Section -->
+        <section id="contact">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                We would love to hear from you!
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Send Us a Message</legend>
+
+                    <p>
+                        <label for="name">Name:</label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Your Name"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email:</label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Your Email"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="message">Your Message:</label>
+                        <br>
+
+                        <textarea id="message"
+                                  name="message"
+                                  rows="6"
+                                  cols="40"
+                                  placeholder="Write your message here..."
+                                  required></textarea>
+                    </p>
+
+                    <button type="submit">
+                        Send Message
+                    </button>
+
+                    <button type="reset">
+                        Reset
+                    </button>
+
+                </fieldset>
+
+            </form>
+
+
+            <h3>Our Location</h3>
+
+            <address>
+
+                Main Market Street<br>
+                Swabi, Pakistan<br>
+
+                Phone:
+                <a href="tel:+923024567890">
+                    +92 302 4567890
+                </a>
+
+            </address>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Copyright &copy; 2026 Faisal's Fast Food Shop
+        </p>
+
+        <p>
+            <a href="#home">Back to Top</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
